@@ -354,7 +354,7 @@ _George Whitehead:_ Thou and thee to one person,
 is Scripture language and the true way of speaking.
 
 [.discourse-part]
-_Gilbert Latey:_ As Paul did to King Agrippa, Acts 26:2.; viz: I think myself happy,
+_Gilbert Latey:_ As Paul did to King Agrippa, Acts 26:2; viz: I think myself happy,
 O King Agrippa, because I shall answer for myself this day before thee;
 touching all the things whereof I am accused of the Jews;
 especially because I know thee to be expert in all customs and questions,
@@ -654,7 +654,7 @@ that the said George Whitehead did take upon him
 to teach in another religious meeting or conventicle,
 held the 23rd of July, 1682, at the Savoy, in the Strand,
 on a conviction made and certified by sir Clement Arminger,
-on the information of John Plilton and Gabriel Shadd, informers:
+on the information of John Hilton and Gabriel Shadd, informers:
 and the said goods were never restored to the owner,
 nor any part of the money levied upon them;
 for Holsworth said that he must be forced to levy fourteen
@@ -880,7 +880,6 @@ contrary to the form of the statute in that case made and provided,
 as sufficiently appears to me, by the oath of two witnesses, to wit, John Sharpless,
 of the parish of St. Martin`'s in the Fields, in the county of Middlesex, mason,
 and Peter Burdet, of the parish of St. Bridget, alias St.
-
 Brides, London, weaver; whereby the aforesaid George Whitebread, by this my record,
 stands convicted, and has forfeited, and moreover,
 upon the aforesaid George Whitebread I have imposed a fine of twenty pounds,
@@ -927,7 +926,7 @@ the record of conviction is to be certified into the next quarter sessions,
 after seizure, or after the penalty is paid or levied.
 
 [.numbered]
-_Thirdly;_ The conviction is for a conventicle said to be held in a house in St,
+_Thirdly;_ The conviction is for a conventicle said to be held in a house in St.
 Martin`'s le Grand, where no family was.
 But in the warrant for distress, it is said,
 it was held in a house in the parish of St. Martin`'s le Grand,
@@ -1040,7 +1039,7 @@ or of the same kind that these indictments are against us,
 for our religious meetings to pray to God, etc.
 What book case, or precedent in common law or equity,
 // lint-disable invalid-characters
-can parallel or warrant the last? footnote:[ΕΙΚΩΝ ΒΑΞΑΙΚΗ page 28.
+can parallel or warrant the last? footnote:[ΕΙΚΩΝ ΒΑΣΙΛΙΚΗ page 28.
 King Charles the first, in his prayer to God, saith,
 viz: Make them at length seriously to consider, that nothing violent or injurious,
 can be religious.
@@ -1265,7 +1264,7 @@ George Whitehead replied, that her evidence was uncertain and doubtful,
 it is an ignoramus evidence, she knows not whether it was preaching or praying,
 therefore not sufficient for conviction.
 Then the mayor asked George Whitehead himself if he did not preach?
-He answered.
+He answered,
 No, not at that time, I was only praying.
 And the constable declared that he took him at prayer.
 The mayor asked if it was according to the liturgy of the church of England?
@@ -1283,7 +1282,7 @@ until the sessions of the peace for the city of London.
 === Proceedings at the sessions at Guildhall, for the city of London, against George Whitehead, the 1st of September, 1684.
 
 Present on the bench, Henry Tulse, knight, lord mayor; Peter Daniel, knight,
-and Samuel Dashwood, sheriff`'s; James Smith, knight, alderman; Thomas Jenner,
+and Samuel Dashwood, sheriffs; James Smith, knight, alderman; Thomas Jenner,
 knight and recorder.
 
 On the 1st of September, 1684, the said George Whitehead,
@@ -1504,7 +1503,7 @@ as well as its being made in the absence of the appellant, appears injurious to 
 and a judgment and fine of twenty pounds passed on him in his absence,
 without so much as any previous notice or summons given him thereof;
 he conceives such kind of procedure to be expressly
-contrary to the law of God Duet. 19:17-18, and chap. 1:16-17,
+contrary to the law of God Deut. 19:17-18, and chap. 1:16-17,
 and John 7:51;--to the common justice and law of the ancient Romans and other nations;
 to equity and right, due order of law, and common course of justice;
 and to ancient English laws and statutes, in the reign of king Edward the third, etc.,
@@ -1574,7 +1573,7 @@ as is also apparent and proved in the liturgy itself.
 
 [.numbered]
 _First;_ For spiritual worship, John, chap.
-iv. appointed in the second lesson at morning prayer, in March 17th,`' and July 16th,
+iv. appointed in the second lesson at morning prayer, in March 17th, and July 16th,
 +++[+++worship the Father in spirit and in truth,]
 verse 23, 24.
 
@@ -1603,7 +1602,7 @@ give thanks unto thee, O Lord, holy Father, Almighty, etc.
 
 [.numbered]
 _Sixthly;_ For what the said appellant and others believe, profess, or pretend,
-for the pouring out of the holy Spirit, and liberty of prophecy thereby; Joel chap.
+for the pouring out of the Holy Spirit, and liberty of prophecy thereby; Joel chap.
 ii. appointed at matins, 20th Sunday after trinity, first lesson, and evening prayer.
 +++[+++Verse 28. I will pour out my Spirit upon all flesh,
 and your sons and your daughters shall prophesy, etc.]

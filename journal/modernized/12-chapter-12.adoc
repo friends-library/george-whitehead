@@ -391,7 +391,7 @@ _George Whitehead:_ If so, then the translators were as simple as we the Quakers
 
 [.discourse-part]
 _King:_ Many of your friends can swear, or take an oath,
-rather than loose their voices in election.
+rather than lose their voices in election.
 
 [.discourse-part]
 _George Whitehead:_ Though some few persons have sworn,
@@ -413,7 +413,7 @@ but only desire, that God in his wisdom may direct and preserve the king,
 and that nothing may be done or permitted that may be to the king`'s dishonour or hurt.
 
 [.discourse-part]
-_Gilbert Latey:_ We would not loose our point that we came to the king for; that is,
+_Gilbert Latey:_ We would not lose our point that we came to the king for; that is,
 the case of our distressed friends in Norwich,
 to whom we desire the king to show his princely clemency for their relief.
 
@@ -653,7 +653,7 @@ that the said George Whitehead did take upon him
 to teach in another religious meeting or conventicle,
 held the 23rd of July, 1682, at the Savoy, in the Strand,
 on a conviction made and certified by sir Clement Arminger,
-on the information of John Plilton and Gabriel Shadd, informers:
+on the information of John Hilton and Gabriel Shadd, informers:
 and the said goods were never restored to the owner,
 nor any part of the money levied upon them;
 for Holsworth said that he must be forced to levy fourteen
@@ -879,7 +879,6 @@ contrary to the form of the statute in that case made and provided,
 as sufficiently appears to me, by the oath of two witnesses, namely, John Sharpless,
 of the parish of St. Martin`'s in the Fields, in the county of Middlesex, mason,
 and Peter Burdet, of the parish of St. Bridget, alias St.
-
 Brides, London, weaver; whereby the aforesaid George Whitebread, by this my record,
 stands convicted, and has forfeited, and moreover,
 upon the aforesaid George Whitebread I have imposed a fine of twenty pounds,
@@ -926,7 +925,7 @@ the record of conviction is to be certified into the next quarter sessions,
 after seizure, or after the penalty is paid or levied.
 
 [.numbered]
-_Thirdly;_ The conviction is for a conventicle said to be held in a house in St,
+_Thirdly;_ The conviction is for a conventicle said to be held in a house in St.
 Martin`'s le Grand, where no family was.
 But in the warrant for distress, it is said,
 it was held in a house in the parish of St. Martin`'s le Grand,
@@ -1039,7 +1038,7 @@ for our religious meetings to pray to God, etc.
 What book case, or precedent in common law or equity,
 can parallel or warrant the last?^
 // lint-disable invalid-characters
-footnote:[ΕΙΚΩΝ ΒΑΞΑΙΚΗ page 28.
+footnote:[ΕΙΚΩΝ ΒΑΣΙΛΙΚΗ page 28.
 King Charles the first, in his prayer to God, says:
 Make them at length seriously to consider, that nothing violent or injurious,
 can be religious.
@@ -1257,7 +1256,7 @@ George Whitehead replied, that her evidence was uncertain and doubtful,
 it is an ignoramus evidence, she knows not whether it was preaching or praying,
 therefore not sufficient for conviction.
 Then the mayor asked George Whitehead himself if he did not preach?
-He answered.
+He answered,
 No, not at that time, I was only praying.
 And the constable declared that he took him at prayer.
 The mayor asked if it was according to the liturgy of the church of England?
@@ -1275,7 +1274,7 @@ until the sessions of the peace for the city of London.
 === Proceedings at the sessions at Guildhall, for the city of London, against George Whitehead, the 1st of September, 1684.
 
 Present on the bench, Henry Tulse, knight, lord mayor; Peter Daniel, knight,
-and Samuel Dashwood, sheriff`'s; James Smith, knight, alderman; Thomas Jenner,
+and Samuel Dashwood, sheriffs; James Smith, knight, alderman; Thomas Jenner,
 knight and recorder.
 
 On the 1st of September, 1684, the said George Whitehead,
@@ -1482,7 +1481,7 @@ appealed in writing from the person convicting to the judgment
 of the justices of the peace in quarter sessions,
 to whom it is said, the justice or justices that first convicted,
 shall return the money levied, and certify under his and their hands and seals,
-the evidence upon which the conviction past.
+the evidence upon which the conviction passed.
 Wherefore the said appellant humbly requests that
 the convicting justice may not sit as judge,
 nor determine in the trial of his traverse or appeal.
@@ -1496,7 +1495,7 @@ as well as its being made in the absence of the appellant, appears injurious to 
 and a judgment and fine of twenty pounds passed on him in his absence,
 without so much as any previous notice or summons given him thereof;
 he conceives such kind of procedure to be expressly
-contrary to the law of God Duet. 19:17-18, and chap. 1:16, 17,
+contrary to the law of God Deut. 19:17-18, and chap. 1:16, 17,
 and John 7:51;--to the common justice and law of the ancient Romans and other nations;
 to equity and right, due order of law, and common course of justice;
 and to ancient English laws and statutes, in the reign of king Edward the third, etc.,
@@ -1568,7 +1567,7 @@ as is also apparent and proved in the liturgy itself.
 
 [.numbered]
 _First;_ For spiritual worship, John, chap.
-iv. appointed in the second lesson at morning prayer, in March 17th,`' and July 16th,
+iv. appointed in the second lesson at morning prayer, in March 17th, and July 16th,
 +++[+++worship the Father in spirit and in truth,]
 verse 23, 24.
 
@@ -1598,7 +1597,7 @@ give thanks unto you, O Lord, holy Father, Almighty, etc.
 
 [.numbered]
 _Sixthly;_ For what the said appellant and others believe, profess, or pretend,
-for the pouring out of the holy Spirit, and liberty of prophecy thereby; Joel chap.
+for the pouring out of the Holy Spirit, and liberty of prophecy thereby; Joel chap.
 ii. appointed at matins, 20th Sunday after trinity, first lesson, and evening prayer.
 +++[+++Verse 28. I will pour out my Spirit upon all flesh,
 and your sons and your daughters shall prophesy, etc.]

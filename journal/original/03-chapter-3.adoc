@@ -88,7 +88,7 @@ the Lord gave me an opportunity to visit Friends at London, of which,
 before my imprisonment at Edmundsbury, I was prevented;
 that visit was very acceptable to Friends there,
 and I had very good service in and through the meetings,
-in the ministry and demonstration of the holy Spirit and truth of Christ;
+in the ministry and demonstration of the Holy Spirit and truth of Christ;
 and divers were convinced thereby, while I was among them, which was not long then;
 but I was concerned to return into Essex and Sussex.
 And having visited meetings at Colchester, Coggeshall, and other parts of Essex,
@@ -181,7 +181,7 @@ who were persecutors and oppressors of his servants or seed; and withal,
 that God would limit him, i. e. John Gurden,
 that he should not effect all his evil designs.
 He deridingly bid me "`Go quake.`"
-I said.
+I said,
 "`Dost thou then despise quaking?`"
 He answered, "`Yes; I do despise quaking.`"
 I said, "`Then thou despisest that which the word of the Lord hath commanded.`"
@@ -190,8 +190,8 @@ said he.
 "`Bring me a bible,`" said I; a bible being there,
 I showed him Ezekiel 12:17-18. "`Moreover the word of the Lord came to me, saying;
 Son of man, eat thy bread with quaking, and drink thy water with trembling,
-and with carefulness.
-Whereupon he could not vindicate his despising quaking.`"
+and with carefulness.`"
+Whereupon he could not vindicate his despising quaking.
 
 His clerk took part of my examination in writing as he ordered him, which being read,
 John Gurden required me to sign it.
@@ -348,7 +348,8 @@ and not in the very way that I came, but somewhat more toward the south;
 so I rode about five miles that evening, to a town called Steeple Bumsted, in Essex,
 where I got lodging in an inn.
 The inn keeper being drunk, and understanding I was called a Quaker, I heard him say,
-"`I`'ll kick him from style to style;`" yet the next morning being more sober,
+// lint-disable obsolete-spellings
+"`I`'ll kick him from stile to stile;`" yet the next morning being more sober,
 when I paid for what I had, he parted friendly with me.
 
 Then I rode to Halsted and Coggeshall, and after that to Colchester,
@@ -474,7 +475,7 @@ Glory to his excellent name and power forever.
 
 I also had a meeting at a place called Clifton upon Teme,
 about seven miles from Worcester; it was without doors in an orchard,
-and many Friends and others came to it, some Friends out of Hereforshire, etc.
+and many Friends and others came to it, some Friends out of Herefordshire, etc.
 After I had some time to preach the truth, one John Dedicote,
 esteemed a minister or priest of Richard Baxter`'s communion,
 accompanied with several others of his brethren, and Colonel Birch,
@@ -566,7 +567,7 @@ Thus I have been often treated by them.
 
 After the said John Dedicote and his brethren could not stand their ground,
 to maintain his plea and arguments,
-for the continuance of sin and imperfection in the best of saints during life.
+for the continuance of sin and imperfection in the best of saints during life,
 Colonel Birch resumed the plea to maintain their point,
 contrary to the apostle John`'s testimony:
 "`Whosoever is born of God doth not commit sin; for his seed remaineth in him,
@@ -575,7 +576,7 @@ Against this the Colonel argued from that article in the Lord`'s prayer;
 "`Forgive us our trespasses, as we forgive them that trespass against us.`"
 "`Therefore,`" said he, "`they had trespasses that needed to be forgiven,
 and they were born of God, and were his children,
-because he was their Father when they said.
+because he was their Father when they said,
 Our Father which art in heaven,`" etc.
 
 This seemed to be the chief argument that was advanced at that dispute,
@@ -602,7 +603,7 @@ But further, as to the point then in question, about calling God our father, etc
 [.numbered]
 1+++.+++ He is so; and may be so called, as he is our Creator,
 having created man in his own image: "`Have we not all one Father?
-hath not one God created us.`"
+hath not one God created us?`"
 
 [.numbered]
 2+++.+++ God is owned to be our father when we are begotten by his living Word,
@@ -647,7 +648,7 @@ and they shall be his sons and daughters, and heirs of his heavenly kingdom fore
 [.numbered]
 6+++.+++ God was pleased to esteem Ephraim his dear son and pleasant child,
 when he was humbled under his chastisement, and prayed to be turned, and repented;
-see Jer. 31:18-20,
+see Jer. 31:18-20.
 And in that low condition the Lord extended compassion and mercy to him, or that tribe.
 Oh! the bowels of the tender mercies of God,
 which move and are opened abundantly in his dear Son Jesus Christ,
@@ -715,7 +716,7 @@ It is no good sense to affirm their faith is sometimes full of doubtings;
 which is little better than to tell us,
 that the faith of the best is full of distrust or unbelief;
 which is contrary to the nature of that true and living faith which is the gift of God,
-which Christ is the author of, and a fruit of the holy Spirit.
+which Christ is the author of, and a fruit of the Holy Spirit.
 It is also called, the faith of the operation of God;
 and though there be a state of weak believers, who are weak in faith,
 or of little faith for a time, yet their faith grows and increases, who follow Christ,
