@@ -102,7 +102,7 @@ that he might not fine others on our account;
 and partly to prevent him from imposing the oath of allegiance upon us,
 to circumvent and entrap us; he questioning us, whether we would take it or not.
 We answered in general, that we could take no oath for conscience sake;
-and therefore desired him to lake that as a caution,
+and therefore desired him to take that as a caution,
 not to go about to ensnare us therewith, since he had begun with us upon another statute,
 touching our meeting.
 He said, if we could neither pay the fines nor take the oath, he would commit us to jail.
@@ -123,7 +123,7 @@ and we should be premunired if we refused to take it; but if we would pay our fi
 he should not send us to prison.
 Which we not doing, having told him where our habitations and estates were,
 which were responsible, he concluded with these words:
-_de non apparentihus et non existentibus eadem est ratio;_ of things not appearing,
+_de non apparentibus et non existentibus eadem est ratio;_ of things not appearing,
 and things not in being, there is the same reason; i. e.,
 our estates that are at London and Ware, appear not at Norwich;
 therefore they are not _in rerum natura,_ or not in being.
@@ -198,7 +198,7 @@ containing a twofold request.
 --
 
 [.letter-heading]
-To the Mayor, Justices, mid Aldermen of the city of Norwich.
+To the Mayor, Justices, and Aldermen of the city of Norwich.
 
 We whose names are hereunto subscribed,
 being prisoners in your city jail for our conscience towards God,
@@ -343,14 +343,14 @@ George Whitehead standing up to the bar, began thus;
 namely: The patience of the court,
 and the indifferency of the court towards the prisoners.
 
-"`That their case may be patiently heard and considered, without prejudication,
+That their case may be patiently heard and considered, without prejudication,
 before any judgment pass against them.
 This we expect from the court.
 We have been five weeks in prison; it is fitting the court should know for what.
 Pray let our court order be produced and read in court,
 that it may be understood what charge we suffer under.
 
-"`Our suffering is twofold; first, above five weeks confinement.
+Our suffering is twofold; first, above five weeks confinement.
 Secondly, the charge that is against us in the court order:
 we request that the court order may be produced and read in court.`"
 
@@ -707,7 +707,7 @@ _George Whitehead:_--That is none of my consequence;
 mine is the same that Judge Coke does instance,
 // lint-disable invalid-characters
 wherein the law of England is _Lex misericordiæ,_ in that it is tender of men`'s liberties,
-and prescribes a due course of procedure Interrupted as it may be applied to our case.
+and prescribes a due course of procedure +++[+++Interrupted] as it may be applied to our case.
 Either we are innocent or nocent; if innocent, we ought to be heard,
 and not delayed in prison; if nocent, or criminal,
 we ought to have due and orderly proceeding, according to the law of the land,
@@ -805,7 +805,7 @@ _Justice Briggs:_ I am of the mind it should be read; what say you Mr. Bendich?
 _Justice Bendich:_ Yes, truly I am of the mind it should be read.
 
 [.discourse-part]
-_Justice Briggs:_ Pray speak to Mr, Mayor; +++[+++which was done.]
+_Justice Briggs:_ Pray speak to Mr. Mayor; +++[+++which was done.]
 
 [.discourse-part]
 _Mayor to the Recorder:_ Sir, the justices are agreed it should be read.
@@ -847,7 +847,7 @@ The Court Order
 City and county of Norwich.
 
 Whereas George Whitehead
-of the parish of St. Buttoiph in London,
+of the parish of St. Buttolph in London,
 grocer, and Thomas Burr of Ware, in the county of Hartford, maltster,
 have this day assembled together, with several other persons,
 in disturbance of the public peace, and against the laws of this realm;
@@ -1028,7 +1028,7 @@ And not until the party committing does give further order.
 And this does evidently appear by the writs of _Habeas Corpus,_
 both in the king`'s bench and common pleas, exchequer and chancery.
 
-Again he says.
+Again he says,
 The court order ought to be, as has been said, till he be delivered by law.
 
 Again, as the court order must contain the cause,
@@ -1192,7 +1192,7 @@ for the breach of the public peace: they are distinct cases and processes.
 
 [.discourse-part]
 _Recorder:_ Have you anything against the oath of allegiance?
-Or do you except against anything contained in it.?
+Or do you except against anything contained in it?
 
 [.discourse-part]
 _George Whitehead:_
@@ -1550,7 +1550,7 @@ to show how undue it is, if you will but permit the law to be read, which we des
 +++[+++But we ought first to have had proclamation made for our discharge from the two warrants.]
 
 [.discourse-part]
-_Recorder:_ If we should made proclamation, and let you go, we should be laughed at.
+_Recorder:_ If we should make proclamation, and let you go, we should be laughed at.
 No, no: I see you lay upon the catch; we will not discharge you.
 Now we have you here, we shall not let you go, to send a warrant after you,
 to fetch you again.
@@ -1666,7 +1666,7 @@ by whom we would not be thought to overcharge any person, though he was an adver
 therefore we have in some particulars been more sparing than we might have been.
 
 A copy of the prisoners`' certificates, which the recorder, Francis Bacon,
-would not permit to he read in court.
+would not permit to be read in court.
 
 [.embedded-content-document]
 --
@@ -1674,7 +1674,7 @@ would not permit to he read in court.
 These are to certify all whom it may concern, that George Whitehead,
 of the parish of St. Buttolph Bishopsgate, London,
 has lived in the same parish for about ten years last past, in good repute,
-and is esteemed a man of a competent estate, and has lined for all offices in the parish,
+and is esteemed a man of a competent estate, and has fined for all offices in the parish,
 save church warden, and has demeaned himself peaceably in his conduct;
 and he has never been accounted or reputed to be a Jesuit or Papist,
 or any way popishly affected.
@@ -2091,7 +2091,7 @@ blessed be the Lord our God.
 
 We further entreat you to view Francis Bacon`'s proceedings
 against us at your quarter sessions,
-and seriously to consider whether he proceeded either legally or justly with us; as.
+and seriously to consider whether he proceeded either legally or justly with us; as:
 
 In his appearing a party, an open adversary, an accuser, a villifier of us the prisoners,
 in the open court, telling us that there is a law to hang such;
